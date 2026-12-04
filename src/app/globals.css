@@ -315,6 +315,9 @@ a { color: inherit; }
 .career__body { display: grid; gap: 1rem; align-content: start; }
 .career__title { font-family: var(--display); font-weight: 500; font-size: clamp(1.5rem, 2.2vw, 2rem); color: var(--ink); line-height: 1.2; }
 .career__outcome { padding-left: 1.25rem; border-left: 2px solid var(--bronze); font-family: var(--serif); font-size: 1.2rem; color: var(--ink); line-height: 1.45; }
+.career__teams { list-style: none; display: grid; gap: .35rem; font-family: var(--serif); font-size: 1.1rem; color: var(--ink); }
+.career__teams li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; padding-bottom: .35rem; border-bottom: 1px solid var(--rule); }
+.career__highlights { padding-left: 1.1rem; display: grid; gap: .3rem; }
 @media (max-width: 760px) { .career__row { grid-template-columns: 1fr; } }
 
 /* ── 05/06 Dark hospitality rooms ───────────────────── */

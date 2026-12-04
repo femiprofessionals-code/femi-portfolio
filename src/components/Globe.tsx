@@ -11,9 +11,9 @@ function ll(lat: number, lng: number, r: number) {
 }
 
 const PINS = [
-  { id: 'gs',      lat: 40.7128, lng: -74.006,  city: 'New York, NY',   company: 'Goldman Sachs',     role: 'Senior Associate, Global Banking and Markets Transformation', stat: '$580M entity migration. 60% review-cycle reduction. CFTC framework in 30 days.', period: '2023 to Present' },
-  { id: 'carlyle', lat: 38.9072, lng: -77.0369, city: 'Washington, DC', company: 'The Carlyle Group', role: 'Associate, EMEA Fund Operations',                              stat: 'Salesforce CRM built from scratch. Investor onboarding adopted as global standard.', period: '2021 to 2023' },
-  { id: 'trowe',   lat: 39.2904, lng: -76.6122, city: 'Baltimore, MD',  company: 'T. Rowe Price',     role: 'Analyst, Central Operations',                                  stat: 'Foundation in trade settlement, position reconciliation, and global investment operations.', period: '2019 to 2021' },
+  { id: 'gs',      lat: 40.7128, lng: -74.006,  city: 'New York, NY',   company: 'Goldman Sachs',     role: 'Senior Associate (promoted Jan 2024), Global Banking and Markets', stat: '~$580M annualized funding-cost savings. 60% review-cycle reduction. CFTC framework in 30 days.', period: '2023 to Present' },
+  { id: 'carlyle', lat: 38.9072, lng: -77.0369, city: 'Washington, DC', company: 'The Carlyle Group', role: 'Fund Coordinator, EMEA Private Equity Fund Management', stat: 'Salesforce CRM built from scratch. Investor onboarding adopted as global standard.', period: '2021 to 2023' },
+  { id: 'trowe',   lat: 39.2904, lng: -76.6122, city: 'Baltimore, MD',  company: 'T. Rowe Price',     role: 'Central Operations Associate', stat: 'Foundation in trade settlement, position reconciliation, and global investment operations.', period: '2019 to 2021' },
 ]
 
 export default function Globe() {

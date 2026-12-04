@@ -47,7 +47,7 @@ export const METRICS: Metric[] = [
   { value: '$580M', short: 'Funding-cost savings', label: 'annualized funding-cost savings enabled', source: 'Goldman Sachs — Enterprise Inter-Affiliate Clearing' },
   { value: '$13B+', short: 'PE AUM supported', label: 'private-equity AUM supported', source: 'Carlyle — five flagship funds, 40+ co-investment vehicles' },
   { value: '600+', short: 'Clients migrated', label: 'clients in global cross-asset migration', source: 'Goldman Sachs — client & dealer migration' },
-  { value: '60%', short: 'Review-cycle reduction', label: 'review-cycle reduction through applied AI', source: 'Goldman Sachs — Claude-based review workflow' },
+  { value: '60%', short: 'Review-cycle reduction', label: 'review-cycle reduction through applied AI', source: 'Goldman Sachs — AI-enabled review workflow' },
 ]
 
 export type Pillar = 'Private Markets' | 'Product Strategy' | 'Strategic Transformation'
@@ -109,8 +109,38 @@ export const BRIEFS: Brief[] = [
     featured: true,
   },
   {
-    slug: 'ice-clear-credit',
+    slug: 'enterprise-ai-operating-model',
     n: '02',
+    domain: 'Applied AI / Operating Model',
+    pillar: 'Strategic Transformation',
+    institution: 'gs',
+    eyebrow: 'Applied AI / Operating Model / Goldman Sachs',
+    title: 'Enterprise AI-Enabled Operating Model',
+    thesis: 'Streamlining regulatory-response review with AI, with people still in control.',
+    summary:
+      'Developed and deployed a Python-based AI platform that reduced review cycles 60% for 59 users across Legal, Litigation, Compliance and Operations.',
+    metrics: [
+      { value: '60%', label: 'fewer review cycles' },
+      { value: '59', label: 'users' },
+      { value: '4', label: 'functions' },
+    ],
+    context:
+      'Regulatory responses were prepared and approved across Legal, Litigation, Compliance and Operations, with every draft passing through human review.',
+    mandate:
+      'Streamline regulatory-response preparation and approvals while retaining human review and governance.',
+    led: [
+      'Independently developed and deployed a Python-based AI platform',
+      'Translated workflow requirements into an automated drafting and review process',
+      'Supported implementation and adoption across four functions',
+    ],
+    scale: '59 users across four functions: Legal, Litigation, Compliance and Operations.',
+    outcome: '60% reduction in review cycles across 59 users in four functions.',
+    reach: '59 users · 4 functions',
+    signal: 'Hands-on AI development, enterprise adoption, workflow redesign and measurable productivity improvement.',
+  },
+  {
+    slug: 'ice-clear-credit',
+    n: '03',
     domain: 'Market Infrastructure',
     pillar: 'Strategic Transformation',
     institution: 'gs',
@@ -142,18 +172,18 @@ export const BRIEFS: Brief[] = [
   },
   {
     slug: 'enterprise-inter-affiliate-clearing',
-    n: '03',
+    n: '04',
     domain: 'Strategic Transformation',
     pillar: 'Strategic Transformation',
     institution: 'gs',
     eyebrow: 'Strategic Transformation / Enterprise Implementation / Goldman Sachs',
     title: 'Enterprise Inter-Affiliate Clearing',
-    thesis: 'Rewiring a firm-wide operating model across 31 business units.',
+    thesis: 'Rewiring a firm-wide operating model across 31 trading desks.',
     summary:
-      'Set the implementation roadmap across 31 business units and 38 departments, enabling ~$580M in annualized funding-cost savings.',
+      'Set the implementation roadmap across 31 trading desks, 38 departments and 11 divisions, enabling ~$580M in annualized funding-cost savings.',
     metrics: [
       { value: '~$580M', label: 'annualized funding-cost savings' },
-      { value: '31', label: 'business units' },
+      { value: '31', label: 'trading desks' },
       { value: '38', label: 'departments' },
     ],
     context:
@@ -166,16 +196,16 @@ export const BRIEFS: Brief[] = [
       'Legal-entity and booking-model implementation',
       'Risk and issue governance across business, engineering, legal, compliance, operations, risk and finance',
     ],
-    scale: '31 business units; 38 departments; multiple regions and control functions; senior sponsorship across divisions.',
+    scale: '31 trading desks; 38 departments; 11 divisions; multiple regions and control functions; senior sponsorship across divisions.',
     outcome: 'Approximately $580M in annualized funding-cost savings enabled by the enterprise implementation.',
-    reach: '31 business units',
+    reach: '31 trading desks',
     signal:
       'Enterprise orchestration with financial consequences — creating alignment across organizations that do not naturally move as one.',
     featured: true,
   },
   {
     slug: 'kaizen-integration',
-    n: '04',
+    n: '05',
     domain: 'M&A / Integration',
     pillar: 'Strategic Transformation',
     institution: 'gs',
@@ -204,7 +234,7 @@ export const BRIEFS: Brief[] = [
   },
   {
     slug: 'emea-private-equity-investor-experience',
-    n: '05',
+    n: '06',
     domain: 'Private Markets',
     pillar: 'Private Markets',
     institution: 'carlyle',
@@ -236,7 +266,7 @@ export const BRIEFS: Brief[] = [
   },
   {
     slug: 'nav-facility',
-    n: '06',
+    n: '07',
     domain: 'Fund Finance',
     pillar: 'Private Markets',
     institution: 'carlyle',
@@ -276,18 +306,34 @@ export type Role = {
   dates: string
   summary: string
   outcome: string
+  /** Promotion inside the role, shown under the dates. */
+  promoted?: string
+  /** Teams within the role, each with its own dates. */
+  teams?: { name: string; dates: string }[]
+  /** Further evidence from the role. */
+  highlights?: string[]
 }
 
 export const ROLES: Role[] = [
   {
     institution: 'gs',
     company: 'Goldman Sachs',
-    title: 'Senior Associate, Global Banking & Markets Transformation',
+    title: 'Senior Associate, Global Banking & Markets',
     location: 'New York',
     dates: 'November 2023 – Present',
+    promoted: 'Promoted to Senior Associate, January 2024',
+    teams: [
+      { name: 'Transformation Office', dates: 'May 2025 – Present' },
+      { name: 'Regulatory Change Management', dates: 'November 2023 – May 2025' },
+    ],
     summary:
       'Lead product and strategic execution across Global Banking & Markets, partnering with Sales & Trading, Engineering, Legal, Compliance, Risk, Finance and Operations on front-office products, market infrastructure, legal-entity and booking-model changes, client migrations, regulatory work and post-investment integration.',
     outcome: 'Approximately $580M in annualized funding-cost savings enabled by enterprise implementation.',
+    highlights: [
+      'Strategic partner to an 80-person global function.',
+      'Lead a team of three Associates.',
+      'Work with the Executive Office on bringing AI agents into approval workflows, covering adoption and operating-model design.',
+    ],
   },
   {
     institution: 'carlyle',

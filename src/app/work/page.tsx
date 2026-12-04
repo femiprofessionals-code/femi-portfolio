@@ -6,7 +6,7 @@ import { BRIEFS, institutionName } from '@/content/site'
 export const metadata: Metadata = {
   title: 'Selected Work',
   description:
-    'Executive accomplishment briefs across product strategy, market infrastructure, strategic transformation, M&A integration, private equity and fund finance.',
+    'Executive accomplishment briefs across product strategy, applied AI, market infrastructure, strategic transformation, M&A integration, private equity and fund finance.',
   alternates: { canonical: '/work' },
 }
 
