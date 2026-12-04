@@ -148,7 +148,7 @@ export default function VideoHero({
             maxWidth: '54ch',
             marginBottom: '2.75rem',
           }}>
-          Goldman Sachs. The Carlyle Group. T. Rowe Price. CFTC frameworks delivered in 30 days. A $580M entity migration. An AI workflow tool deployed to 60 team members. Three platforms in development.
+          Goldman Sachs. The Carlyle Group. T. Rowe Price. CFTC frameworks delivered in 30 days. ~$580M in annualized funding-cost savings. An AI workflow tool deployed to 59 users. Three platforms in development.
         </motion.p>
 
         <motion.div {...fadeUp(0.55)}

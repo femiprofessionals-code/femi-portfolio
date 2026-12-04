@@ -19,7 +19,7 @@ export const ZONES: { identity: Rect; mobileCrop: Rect } = {
 /** Identity on the wall. Positioning is Femi's selected emphasis; the line is a synthesis of femifalade.com. */
 export const IDENTITY = {
   positioning: 'Strategic Transformation',
-  intro: 'Transformation, financial operations, and AI-enabled workflows across institutional finance.',
+  intro: 'Enterprise transformation, AI-enabled products and measurable business value across institutional finance.',
 }
 
 export type Frame = {
@@ -44,9 +44,9 @@ export type Frame = {
 
 /** Hung left → right in career order. */
 export const FRAMES: Frame[] = [
-  { id: 'trowe', company: 'T. Rowe Price', role: 'Analyst, Central Operations', dates: 'Oct 2019 – Jun 2021', years: '2019 – 2021', href: '/experience#t-rowe-price', art: '/art/trowe-painting', mat: [526, 368, 99, 102], hitbox: [498, 339, 156, 247], glow: [456, 330, 240, 200], outer: [502, 343, 148, 151] },
-  { id: 'carlyle', company: 'The Carlyle Group', role: 'Associate, EMEA Fund Operations', dates: 'Jun 2021 – Nov 2023', years: '2021 – 2023', href: '/experience#the-carlyle-group', art: '/art/carlyle-painting', mat: [698, 368, 100, 102], hitbox: [670, 339, 156, 247], glow: [628, 330, 240, 200], outer: [674, 343, 148, 151] },
-  { id: 'gs', company: 'Goldman Sachs', role: 'Senior Associate, Global Banking and Markets Transformation', dates: 'Nov 2023 – Present', years: '2023 – Present', href: '/experience#goldman-sachs', art: '/art/gs-painting', mat: [870, 368, 100, 102], hitbox: [841, 339, 157, 247], glow: [799, 330, 240, 200], outer: [845, 343, 149, 151] },
+  { id: 'trowe', company: 'T. Rowe Price', role: 'Central Operations Associate', dates: 'Oct 2019 – May 2021', years: '2019 – 2021', href: '/experience#t-rowe-price', art: '/art/trowe-painting', mat: [526, 368, 99, 102], hitbox: [498, 339, 156, 247], glow: [456, 330, 240, 200], outer: [502, 343, 148, 151] },
+  { id: 'carlyle', company: 'The Carlyle Group', role: 'Fund Coordinator, EMEA Private Equity Fund Management', dates: 'May 2021 – Nov 2023', years: '2021 – 2023', href: '/experience#the-carlyle-group', art: '/art/carlyle-painting', mat: [698, 368, 100, 102], hitbox: [670, 339, 156, 247], glow: [628, 330, 240, 200], outer: [674, 343, 148, 151] },
+  { id: 'gs', company: 'Goldman Sachs', role: 'Senior Associate (promoted Jan 2024), Global Banking and Markets', dates: 'Nov 2023 – Present', years: '2023 – Present', href: '/experience#goldman-sachs', art: '/art/gs-painting', mat: [870, 368, 100, 102], hitbox: [841, 339, 157, 247], glow: [799, 330, 240, 200], outer: [845, 343, 149, 151] },
 ]
 
 /** The olive tree's canopy and trunk, down to the planter rim (RoomTree, docs/asset-lock/scripts/tree.py). */

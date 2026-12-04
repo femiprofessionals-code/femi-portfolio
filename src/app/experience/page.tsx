@@ -43,11 +43,24 @@ export default function ExperiencePage() {
                   ) })()}
                   <Wordmark inst={INSTITUTIONS.find(i => i.key === r.institution)!} />
                   <span className="meta">{r.dates}</span>
+                  {r.promoted && <span className="meta">{r.promoted}</span>}
                   <span className="meta">{r.location}</span>
                 </div>
                 <div className="career__body">
                   <h2 className="career__title">{r.title}</h2>
+                  {r.teams && (
+                    <ul className="career__teams">
+                      {r.teams.map(t => (
+                        <li key={t.name}><span>{t.name}</span> <span className="meta">{t.dates}</span></li>
+                      ))}
+                    </ul>
+                  )}
                   <p className="body">{r.summary}</p>
+                  {r.highlights && (
+                    <ul className="body career__highlights">
+                      {r.highlights.map(h => <li key={h}>{h}</li>)}
+                    </ul>
+                  )}
                   <p className="career__outcome">{r.outcome}</p>
                 </div>
               </article>
